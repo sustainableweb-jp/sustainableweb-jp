@@ -1,0 +1,393 @@
+{
+	"title": "Web Sustainability Guidelines",
+	"edition": "Group Note Draft",
+	"category": [
+		{
+			"id": "1",
+			"name": "イントロダクション"
+		},
+		{
+			"id": "2",
+			"name": "ユーザ体験設計",
+			"shortName": "UX Design",
+			"guidelines": [
+				{
+					"id": "identify-assess-disclose-review-and-mitigate-sustainability-impacts",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#identify-assess-disclose-review-and-mitigate-sustainability-impacts",
+					"guideline": "サステナビリティへの影響を特定し、評価し、開示し、見直し、軽減する"
+				},
+				{
+					"id": "understand-user-requirements-or-constraints",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#understand-user-requirements-or-constraints",
+					"guideline": "利用者の要件又は制約を理解する"
+				},
+				{
+					"id": "integrate-sustainability-into-every-stage-of-the-ideation-process",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#integrate-sustainability-into-every-stage-of-the-ideation-process",
+					"guideline": "アイデア創出プロセスのあらゆる段階にサステナビリティを組み込む"
+				},
+				{
+					"id": "design-efficient-and-streamlined-user-journeys",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#design-efficient-and-streamlined-user-journeys",
+					"guideline": "効率的で無駄のないユーザジャーニーを設計する"
+				},
+				{
+					"id": "design-to-assist-and-not-to-distract",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#design-to-assist-and-not-to-distract",
+					"guideline": "注意をそらさず、支援するように設計する"
+				},
+				{
+					"id": "avoid-being-manipulative-or-deceptive",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#avoid-being-manipulative-or-deceptive",
+					"guideline": "操作的又は欺瞞的になることを避ける"
+				},
+				{
+					"id": "make-deliverables-understandable-and-reusable",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#make-deliverables-understandable-and-reusable",
+					"guideline": "成果物を理解しやすく、再利用可能なものにする"
+				},
+				{
+					"id": "use-a-design-system-for-interface-consistency",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#use-a-design-system-for-interface-consistency",
+					"guideline": "インタフェースの一貫性を保つためにデザインシステムを使用する"
+				},
+				{
+					"id": "optimize-media-to-reduce-resource-use",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#optimize-media-to-reduce-resource-use",
+					"guideline": "リソース使用量を削減するためにメディアを最適化する"
+				},
+				{
+					"id": "ensure-animation-is-proportionate-and-easy-to-control",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#ensure-animation-is-proportionate-and-easy-to-control",
+					"guideline": "アニメーションが適度で、制御しやすいようにする"
+				},
+				{
+					"id": "use-optimized-web-typography",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#use-optimized-web-typography",
+					"guideline": "最適化されたウェブタイポグラフィを使用する"
+				},
+				{
+					"id": "avoid-unwanted-notifications",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#avoid-unwanted-notifications",
+					"guideline": "望まれない通知を避ける"
+				},
+				{
+					"id": "reduce-the-impact-of-downloadable-and-physical-documents",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#reduce-the-impact-of-downloadable-and-physical-documents",
+					"guideline": "ダウンロード可能な文書及び物理的な文書による影響を低減する"
+				},
+				{
+					"id": "involve-users-early-in-the-project",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#involve-users-early-in-the-project",
+					"guideline": "プロジェクトの早い段階から利用者を関与させる"
+				},
+				{
+					"id": "audit-and-test-for-bugs-or-issues-requiring-resolution",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#audit-and-test-for-bugs-or-issues-requiring-resolution",
+					"guideline": "解決が必要なバグ又は問題がないか監査し、テストする"
+				},
+				{
+					"id": "validate-usability-through-testing-and-real-world-usage",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#validate-usability-through-testing-and-real-world-usage",
+					"guideline": "テスト及び実際の利用を通じてユーザビリティを検証する"
+				},
+				{
+					"id": "provide-cross-platform-compatibility-support",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#provide-cross-platform-compatibility-support",
+					"guideline": "クロスプラットフォームの互換性をサポートする"
+				}
+			]
+		},
+		{
+			"id": "3",
+			"name": "ウェブ開発",
+			"shortName": "Web Development",
+			"guidelines": [
+				{
+					"id": "set-goals-based-on-performance-and-energy-impact",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#set-goals-based-on-performance-and-energy-impact",
+					"guideline": "パフォーマンス及びエネルギーへの影響に基づいて目標を設定する"
+				},
+				{
+					"id": "minify-and-remove-unused-code",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#minify-and-remove-unused-code",
+					"guideline": "コードをミニファイし、未使用のコードを削除する"
+				},
+				{
+					"id": "modularize-bandwidth-heavy-components",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#modularize-bandwidth-heavy-components",
+					"guideline": "帯域幅を多く使うコンポーネントをモジュール化する"
+				},
+				{
+					"id": "avoid-redundancy-and-duplication-in-code",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#avoid-redundancy-and-duplication-in-code",
+					"guideline": "コードの冗長性及び重複を避ける"
+				},
+				{
+					"id": "treat-third-parties-the-same-as-first-parties",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#treat-third-parties-the-same-as-first-parties",
+					"guideline": "サードパーティをファーストパーティと同じように扱う"
+				},
+				{
+					"id": "ensure-code-follows-good-semantic-practices",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#ensure-code-follows-good-semantic-practices",
+					"guideline": "コードがセマンティクスに関する適切なプラクティスに従うようにする"
+				},
+				{
+					"id": "defer-the-loading-of-non-critical-resources",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#defer-the-loading-of-non-critical-resources",
+					"guideline": "クリティカルでないリソースの読み込みを遅延させる"
+				},
+				{
+					"id": "structure-metadata-for-machine-readability",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#structure-metadata-for-machine-readability",
+					"guideline": "機械可読性のためにメタデータを構造化する"
+				},
+				{
+					"id": "use-media-queries-that-support-sustainability-goals",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#use-media-queries-that-support-sustainability-goals",
+					"guideline": "サステナビリティ目標の達成に役立つメディアクエリを使用する"
+				},
+				{
+					"id": "ensure-layouts-work-for-different-devices-and-requirements",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#ensure-layouts-work-for-different-devices-and-requirements",
+					"guideline": "レイアウトが様々なデバイス及び要件に対応するようにする"
+				},
+				{
+					"id": "use-sustainable-javascript-and-apis",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#use-sustainable-javascript-and-apis",
+					"guideline": "サステナブルな JavaScript 及び API を使用する"
+				},
+				{
+					"id": "use-dependencies-sparingly-and-maintain-them",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#use-dependencies-sparingly-and-maintain-them",
+					"guideline": "依存関係を控えめに使用し、保守する"
+				},
+				{
+					"id": "include-expected-and-beneficial-files",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#include-expected-and-beneficial-files",
+					"guideline": "想定されるファイル及び有益なファイルを含める"
+				},
+				{
+					"id": "use-the-most-efficient-solution-for-your-service",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#use-the-most-efficient-solution-for-your-service",
+					"guideline": "サービスにとって最も効率的な解決策を使用する"
+				},
+				{
+					"id": "use-the-latest-stable-language-version",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#use-the-latest-stable-language-version",
+					"guideline": "言語の最新の安定バージョンを使用する"
+				},
+				{
+					"id": "reduce-the-number-and-complexity-of-database-queries",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#reduce-the-number-and-complexity-of-database-queries",
+					"guideline": "データベースクエリの数及び複雑さを低減する"
+				}
+			]
+		},
+		{
+			"id": "4",
+			"name": "ホスティング、インフラストラクチャ、及びシステム",
+			"shortName": "Hosting and Infrastructure",
+			"guidelines": [
+				{
+					"id": "use-sustainable-hosting",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#use-sustainable-hosting",
+					"guideline": "サステナブルなホスティングを使用する"
+				},
+				{
+					"id": "optimize-caching-and-support-offline-access",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#optimize-caching-and-support-offline-access",
+					"guideline": "キャッシュを最適化し、オフラインアクセスをサポートする"
+				},
+				{
+					"id": "reduce-data-transfer-with-compression",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#reduce-data-transfer-with-compression",
+					"guideline": "圧縮によってデータ転送量を削減する"
+				},
+				{
+					"id": "setup-necessary-error-pages-and-redirection-links",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#setup-necessary-error-pages-and-redirection-links",
+					"guideline": "必要なエラーページ及びリダイレクトを用意する"
+				},
+				{
+					"id": "avoid-maintaining-unnecessary-virtualized-environments-or-containers",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#avoid-maintaining-unnecessary-virtualized-environments-or-containers",
+					"guideline": "不要な仮想化環境又はコンテナの維持を避ける"
+				},
+				{
+					"id": "use-automation-wisely",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#use-automation-wisely",
+					"guideline": "自動化を賢明に使用する"
+				},
+				{
+					"id": "define-the-frequency-of-data-refreshes",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#define-the-frequency-of-data-refreshes",
+					"guideline": "データの更新頻度を定める"
+				},
+				{
+					"id": "back-up-critical-data-at-routine-intervals",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#back-up-critical-data-at-routine-intervals",
+					"guideline": "重要なデータを定期的にバックアップする"
+				},
+				{
+					"id": "assess-the-impact-and-requirements-of-data-processing",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#assess-the-impact-and-requirements-of-data-processing",
+					"guideline": "データ処理の影響及び要件を評価する"
+				},
+				{
+					"id": "use-content-delivery-networks-cdns-when-beneficial",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#use-content-delivery-networks-cdns-when-beneficial",
+					"guideline": "有益な場合はコンテンツデリバリネットワーク (CDN) を使用する"
+				},
+				{
+					"id": "ensure-infrastructure-fits-project-requirements",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#ensure-infrastructure-fits-project-requirements",
+					"guideline": "インフラストラクチャがプロジェクトの要件に見合うようにする"
+				},
+				{
+					"id": "store-data-according-to-the-needs-of-your-users",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#store-data-according-to-the-needs-of-your-users",
+					"guideline": "利用者のニーズに応じてデータを保存する"
+				}
+			]
+		},
+		{
+			"id": "5",
+			"name": "事業戦略及びプロダクトマネジメント",
+			"shortName": "Business and Product",
+			"guidelines": [
+				{
+					"id": "have-an-ethical-and-sustainable-product-strategy",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#have-an-ethical-and-sustainable-product-strategy",
+					"guideline": "倫理的でサステナブルな製品戦略を策定する"
+				},
+				{
+					"id": "assign-a-sustainability-advocate",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#assign-a-sustainability-advocate",
+					"guideline": "サステナビリティ推進担当者を任命する"
+				},
+				{
+					"id": "inform-raise-awareness-and-train-for-sustainability",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#inform-raise-awareness-and-train-for-sustainability",
+					"guideline": "サステナビリティについて情報提供し、意識を高め、研修を行う"
+				},
+				{
+					"id": "communicate-the-environmental-impact-of-user-choices",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#communicate-the-environmental-impact-of-user-choices",
+					"guideline": "利用者の選択による環境への影響を伝える"
+				},
+				{
+					"id": "calculate-the-environmental-impact",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#calculate-the-environmental-impact",
+					"guideline": "環境への影響を算定する"
+				},
+				{
+					"id": "define-clear-organizational-sustainability-goals-and-metrics",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#define-clear-organizational-sustainability-goals-and-metrics",
+					"guideline": "組織として明確なサステナビリティ目標及び指標を定める"
+				},
+				{
+					"id": "validate-web-sustainability-efforts-through-external-verification",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#validate-web-sustainability-efforts-through-external-verification",
+					"guideline": "外部検証を通じてウェブサステナビリティへの取り組みの妥当性を確認する"
+				},
+				{
+					"id": "support-mandatory-disclosures-and-reporting",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#support-mandatory-disclosures-and-reporting",
+					"guideline": "義務的な開示及び報告に対応する"
+				},
+				{
+					"id": "create-one-or-more-impact-business-models",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#create-one-or-more-impact-business-models",
+					"guideline": "一つ以上のインパクトビジネスモデルを構築する"
+				},
+				{
+					"id": "follow-a-product-management-and-maintenance-strategy",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#follow-a-product-management-and-maintenance-strategy",
+					"guideline": "プロダクトマネジメント及び保守に関する戦略に従う"
+				},
+				{
+					"id": "implement-continuous-improvement-procedures",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#implement-continuous-improvement-procedures",
+					"guideline": "継続的改善の手順を実施する"
+				},
+				{
+					"id": "document-updates-and-evolutions",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#document-updates-and-evolutions",
+					"guideline": "更新及び変遷を文書化する"
+				},
+				{
+					"id": "evaluate-if-a-digital-product-or-service-is-necessary",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#evaluate-if-a-digital-product-or-service-is-necessary",
+					"guideline": "デジタル製品又はサービスが必要かどうかを評価する"
+				},
+				{
+					"id": "provide-a-supplier-standards-of-practice-document",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#provide-a-supplier-standards-of-practice-document",
+					"guideline": "サプライヤ向けの実践基準文書を提供する"
+				},
+				{
+					"id": "share-economic-benefits",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#share-economic-benefits",
+					"guideline": "経済的利益を共有する"
+				},
+				{
+					"id": "share-decision-making-power-with-affected-parties",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#share-decision-making-power-with-affected-parties",
+					"guideline": "影響を受ける当事者と意思決定権限を共有する"
+				},
+				{
+					"id": "use-diversity-equity-justice-inclusion-deji-practices",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#use-diversity-equity-justice-inclusion-deji-practices",
+					"guideline": "多様性、公平性、正義、包摂性 (DEJI) の実践を取り入れる"
+				},
+				{
+					"id": "promote-responsible-data-practices",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#promote-responsible-data-practices",
+					"guideline": "データに関する責任ある実践を推進する"
+				},
+				{
+					"id": "establish-responsible-practices-around-ai-and-emerging-or-disruptive-technologies",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#establish-responsible-practices-around-ai-and-emerging-or-disruptive-technologies",
+					"guideline": "AI、及び新興技術又は破壊的技術に関する責任ある実践を確立する"
+				},
+				{
+					"id": "adopt-responsible-financial-practices",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#adopt-responsible-financial-practices",
+					"guideline": "財務に関する責任ある実践を取り入れる"
+				},
+				{
+					"id": "adopt-organizational-philanthropy-practices",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#adopt-organizational-philanthropy-practices",
+					"guideline": "組織としてフィランソロピーの実践を取り入れる"
+				},
+				{
+					"id": "plan-for-a-digital-product-or-service-s-care-and-end-of-life",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#plan-for-a-digital-product-or-service-s-care-and-end-of-life",
+					"guideline": "デジタル製品又はサービスの維持管理及び提供終了について計画する"
+				},
+				{
+					"id": "repair-reuse-refurbish-recycle-or-reduce-e-waste",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#repair-reuse-refurbish-recycle-or-reduce-e-waste",
+					"guideline": "修理、再利用、再整備、リサイクル、又は電子廃棄物の削減を行う"
+				},
+				{
+					"id": "define-performance-environmental-and-human-budgets",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#define-performance-environmental-and-human-budgets",
+					"guideline": "パフォーマンス、環境、及び人的リソースの予算を定める"
+				},
+				{
+					"id": "use-and-contribute-to-open-source",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#use-and-contribute-to-open-source",
+					"guideline": "オープンソースを使用し、貢献する"
+				},
+				{
+					"id": "create-a-business-continuity-and-disaster-recovery-plan",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#create-a-business-continuity-and-disaster-recovery-plan",
+					"guideline": "事業継続及び災害復旧の計画を作成する"
+				}
+			]
+		}
+	]
+}
