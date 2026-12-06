@@ -279,6 +279,17 @@
 			"ja": "コンテンツデリバリネットワーク (CDN)"
 		},
 		{
+			"en": "minify",
+			"ja": "ミニファイする",
+			"note": "「圧縮する」は compress の訳なので使わない。「縮小する」「最小化する」も使わない",
+			"examples": [
+				{
+					"en": "Minify and remove unused code",
+					"ja": "コードをミニファイし、未使用のコードを削除する"
+				}
+			]
+		},
+		{
 			"en": "infrastructure",
 			"ja": "インフラストラクチャ"
 		},

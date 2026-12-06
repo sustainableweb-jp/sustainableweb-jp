@@ -4,12 +4,39 @@
 	"category": [
 		{
 			"id": "1",
-			"name": "イントロダクション"
+			"name": "イントロダクション",
+			"sections": [
+				{
+					"id": "background-on-wsg",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#background-on-wsg",
+					"name": "WSG の背景"
+				},
+				{
+					"id": "wsg-layers-of-guidance",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#wsg-layers-of-guidance",
+					"name": "WSG のガイダンス構造"
+				},
+				{
+					"id": "testing-and-metrics",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#testing-and-metrics",
+					"name": "テスト及び指標"
+				},
+				{
+					"id": "conformance",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#conformance",
+					"name": "適合"
+				},
+				{
+					"id": "relationships",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#relationships",
+					"name": "関係性"
+				}
+			]
 		},
 		{
 			"id": "2",
 			"name": "ユーザ体験設計",
-			"shortName": "UX Design",
+			"shortName": "UX 設計",
 			"guidelines": [
 				{
 					"id": "identify-assess-disclose-review-and-mitigate-sustainability-impacts",
@@ -101,7 +128,7 @@
 		{
 			"id": "3",
 			"name": "ウェブ開発",
-			"shortName": "Web Development",
+			"shortName": "ウェブ開発",
 			"guidelines": [
 				{
 					"id": "set-goals-based-on-performance-and-energy-impact",
@@ -188,7 +215,7 @@
 		{
 			"id": "4",
 			"name": "ホスティング、インフラストラクチャ、及びシステム",
-			"shortName": "Hosting and Infrastructure",
+			"shortName": "ホスティング及びインフラストラクチャ",
 			"guidelines": [
 				{
 					"id": "use-sustainable-hosting",
@@ -255,7 +282,7 @@
 		{
 			"id": "5",
 			"name": "事業戦略及びプロダクトマネジメント",
-			"shortName": "Business and Product",
+			"shortName": "事業及びプロダクト",
 			"guidelines": [
 				{
 					"id": "have-an-ethical-and-sustainable-product-strategy",
